@@ -20,7 +20,7 @@ O objetivo é manter um histórico organizado de toda a minha evolução no curs
 
 ### 📌 Detalhes Académicos
 
-* **Semestre Atual:** S2
+* **Semestre Atual:** S4
 * **Objetivo:** Repositório de Atividades e Treinos
 
 ---
